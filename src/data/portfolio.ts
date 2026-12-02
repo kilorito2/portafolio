@@ -111,7 +111,7 @@ export const portfolio: PortfolioData = {
   about: {
     paragraphs: [
       'Estudio la Tecnicatura Universitaria en Programación en la UTN (Tucumán). Por mi cuenta hago apps de escritorio para Windows: Rust Sonar (mezclador de audio en Rust, con app de celular en Flutter), Michi (navegador en Rust sobre WebView2) y Mirra (controlar la PC desde el celular por WebRTC).',
-      'En web hago aplicaciones completas como Takitho, un sistema de pedidos para una taquería con tablero de cocina en vivo, 562 tests y CI, y landings animadas con GSAP y Three.js. Todo lo que muestro acá tiene el código público en GitHub y, cuando se puede, una demo para probarlo.',
+      'En web hago aplicaciones completas como Takitho, un sistema de pedidos para una taquería con tablero de cocina en vivo y 562 tests automáticos, y landings animadas con GSAP y Three.js. Todo lo que muestro acá tiene el código público en GitHub y, cuando se puede, una demo para probarlo.',
     ],
     stats: [
       { label: 'RAM de Rust Sonar en segundo plano', value: '4,8 MB' },
@@ -174,7 +174,7 @@ export const portfolio: PortfolioData = {
       name: 'Takitho',
       category: 'fullstack',
       description:
-        'Proyecto personal: pedidos online para una taquería de barrio, con carta y checkout para clientes, tablero de cocina en vivo y panel de administración. Los precios y horarios los decide siempre el servidor. Tiene 562 tests automáticos y CI.',
+        'Proyecto personal: pedidos online para una taquería de barrio, con carta y checkout para clientes, tablero de cocina en vivo y panel de administración. Los precios y horarios los decide siempre el servidor. Tiene 562 tests automáticos.',
       tags: ['React', 'TypeScript', 'Supabase', 'Tailwind CSS'],
       repo: 'https://github.com/kilorito2/takitho',
       image: '/projects/takitho.jpg',
@@ -342,7 +342,7 @@ export const portfolio: PortfolioData = {
       highlights: [
         'Rust Sonar: mezclador de audio para Windows en Rust; 4,8 MB de RAM en segundo plano contra 275 MB de SteelSeries GG',
         'Michi: navegador para Windows en Rust sobre WebView2, con instalador publicado',
-        'Takitho: sistema de pedidos con tablero de cocina en vivo, 562 tests automáticos y CI en GitHub Actions',
+        'Takitho: sistema de pedidos con tablero de cocina en vivo, 562 tests automáticos',
         'Mirra: control de la PC desde el celular por WebRTC cifrado, con tests unitarios y end-to-end',
       ],
     },
