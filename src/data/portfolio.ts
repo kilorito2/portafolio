@@ -97,25 +97,25 @@ export const portfolio: PortfolioData = {
   // en otro orden), cambialo acá nomás.
   name: 'Luciano Rodríguez López',
   alias: 'Kilorito',
-  role: 'Desarrollador Full Stack Junior',
+  role: 'Desarrollador de software',
   location: 'Famaillá, Tucumán, Argentina',
   availability: 'Disponible todo el día, todos los días',
   tagline:
-    'Desarrollador Full Stack Junior especializado en React y TypeScript, construyendo interfaces web prolijas y funcionales.',
+    'Desarrollador de software: apps de escritorio para Windows en Rust y TypeScript, y web full-stack con React.',
   heroSubtext:
-    'Construyo interfaces con código y atención al detalle. Full Stack Junior enfocado en React y TypeScript, con ganas de seguir creciendo y aportar en proyectos reales.',
+    'Hago software que se puede medir: Rust Sonar, mi mezclador de audio para Windows, ocupa 4,8 MB de RAM en segundo plano; SteelSeries GG, la app comercial en la que se inspira, ocupa 275 MB en la misma PC.',
   email: 'luciano07.rodri@gmail.com',
   resumeUrl: '/CV_Luciano_Rodriguez_Lopez.pdf',
   avatarUrl: '/avatar.jpg',
 
   about: {
     paragraphs: [
-      'Estudiante de Tecnicatura en Programación y desarrollador Full Stack Junior. Me apasiona crear aplicaciones web, resolver problemas mediante la programación y aprender nuevas tecnologías.',
-      'Tengo experiencia académica y práctica desarrollando proyectos con HTML, CSS, JavaScript, Python y otras tecnologías. Busco seguir creciendo profesionalmente y participar en proyectos donde pueda aportar y adquirir experiencia.',
+      'Estudio la Tecnicatura Universitaria en Programación en la UTN (Tucumán). Por mi cuenta hago apps de escritorio para Windows: Rust Sonar (mezclador de audio en Rust, con app de celular en Flutter), Michi (navegador en Rust sobre WebView2) y Mirra (controlar la PC desde el celular por WebRTC).',
+      'En web hago aplicaciones completas como Takitho, un sistema de pedidos para una taquería con tablero de cocina en vivo, 562 tests y CI, y landings animadas con GSAP y Three.js. Todo lo que muestro acá tiene el código público en GitHub y, cuando se puede, una demo para probarlo.',
     ],
     stats: [
-      { label: 'Proyectos publicados', value: '18' },
-      { label: 'Stack principal', value: 'React' },
+      { label: 'RAM de Rust Sonar en segundo plano', value: '4,8 MB' },
+      { label: 'Tests automáticos en Takitho', value: '562' },
       { label: 'Disponibilidad', value: 'Full-time' },
     ],
   },
@@ -129,11 +129,23 @@ export const portfolio: PortfolioData = {
       items: ['React', 'TypeScript', 'JavaScript', 'Next.js', 'Tailwind CSS', 'HTML', 'CSS'],
     },
     { label: 'Animación y 3D', items: ['GSAP', 'Motion', 'Lenis', 'Three.js'] },
-    { label: 'Backend & datos', items: ['Node.js', 'Python', 'Rust', 'Supabase', 'APIs REST'] },
-    { label: 'Herramientas', items: ['Electron', 'Git', 'GitHub', 'Vite', 'Vitest', 'Playwright', 'Vercel'] },
+    { label: 'Escritorio y móvil', items: ['Rust', 'Electron', 'WebView2', 'WebRTC', 'Flutter'] },
+    { label: 'Backend & datos', items: ['Node.js', 'Python', 'PostgreSQL', 'Supabase', 'APIs REST'] },
+    { label: 'Herramientas', items: ['Git', 'GitHub Actions', 'Vite', 'Vitest', 'Playwright', 'Vercel'] },
   ],
 
   projects: [
+    {
+      id: 'rust-sonar',
+      name: 'Rust Sonar',
+      category: 'apps',
+      description:
+        'Mezclador de audio por canales para Windows, al estilo de SteelSeries Sonar: canales separados (juego, chat y más), EQ paramétrico de hasta 16 bandas, supresión de ruido del micrófono con IA local y control desde una app de celular. En segundo plano usa 4,8 MB de RAM contra 275 MB de SteelSeries GG, medido en la misma PC.',
+      tags: ['Rust', 'Flutter', 'Windows'],
+      repo: 'https://github.com/kilorito2/rust-sonar',
+      image: '/projects/rust-sonar.jpg',
+      featured: true,
+    },
     {
       id: 'michi',
       name: 'Michi',
@@ -147,18 +159,6 @@ export const portfolio: PortfolioData = {
       featured: true,
     },
     {
-      id: 'terra',
-      name: 'Terra',
-      category: 'landing',
-      description:
-        'Landing page inmersiva sobre cambio climático: estadísticas verificadas, causas de la crisis y acciones concretas para impulsar energías renovables y el cuidado ambiental.',
-      tags: ['React', 'TypeScript', 'Tailwind CSS', 'Motion'],
-      href: 'https://terra-two-bice.vercel.app',
-      repo: 'https://github.com/kilorito2/Terra',
-      image: '/projects/terra.jpg',
-      featured: true,
-    },
-    {
       id: 'mirra',
       name: 'Mirra',
       category: 'apps',
@@ -168,6 +168,16 @@ export const portfolio: PortfolioData = {
       href: 'https://github.com/kilorito2/mirra-remote/releases/latest',
       repo: 'https://github.com/kilorito2/mirra-remote',
       image: '/projects/mirra.jpg',
+    },
+    {
+      id: 'takitho',
+      name: 'Takitho',
+      category: 'fullstack',
+      description:
+        'Proyecto personal: pedidos online para una taquería de barrio, con carta y checkout para clientes, tablero de cocina en vivo y panel de administración. Los precios y horarios los decide siempre el servidor. Tiene 562 tests automáticos y CI.',
+      tags: ['React', 'TypeScript', 'Supabase', 'Tailwind CSS'],
+      repo: 'https://github.com/kilorito2/takitho',
+      image: '/projects/takitho.jpg',
     },
     {
       id: 'sakana-chat',
@@ -301,28 +311,6 @@ export const portfolio: PortfolioData = {
       image: '/projects/velmont-grand-hotel.jpg',
     },
     {
-      id: 'altitude-landing',
-      name: 'Altitude',
-      category: 'landing',
-      description:
-        'Landing de una plataforma de datos satelitales y de sensores procesados en tiempo real para clima, agricultura y logística, con hero cinematográfico y sección de arquitectura.',
-      tags: ['Vite', 'JavaScript', 'CSS'],
-      href: 'https://altitude-landing-iota.vercel.app',
-      repo: 'https://github.com/kilorito2/altitude-landing',
-      image: '/projects/altitude-landing.jpg',
-    },
-    {
-      id: 'ia-landing-page',
-      name: 'Programming, Rewritten by AI',
-      category: 'landing',
-      description:
-        'Landing editorial sobre cómo la IA está cambiando la programación, con tipografía pixelada, fondo generativo y secciones de investigación e insights.',
-      tags: ['HTML', 'CSS', 'JavaScript'],
-      href: 'https://ia-landing-page-green.vercel.app',
-      repo: 'https://github.com/kilorito2/ia-landing-page',
-      image: '/projects/ia-landing-page.jpg',
-    },
-    {
       id: 'portafolio-camarografo',
       name: 'Emilia Duarte · Foto & Cine',
       category: 'portfolio',
@@ -349,13 +337,13 @@ export const portfolio: PortfolioData = {
       ],
     },
     {
-      role: 'Proyectos Académicos de Programación',
-      company: 'Proyectos académicos',
+      role: 'Desarrollo de software',
+      company: 'Proyectos propios',
       highlights: [
-        'Desarrollo de programas utilizando distintos lenguajes',
-        'Resolución de problemas mediante lógica computacional',
-        'Trabajo en equipo en proyectos de programación',
-        'Aplicación de buenas prácticas de programación',
+        'Rust Sonar: mezclador de audio para Windows en Rust; 4,8 MB de RAM en segundo plano contra 275 MB de SteelSeries GG',
+        'Michi: navegador para Windows en Rust sobre WebView2, con instalador publicado',
+        'Takitho: sistema de pedidos con tablero de cocina en vivo, 562 tests automáticos y CI en GitHub Actions',
+        'Mirra: control de la PC desde el celular por WebRTC cifrado, con tests unitarios y end-to-end',
       ],
     },
     {
