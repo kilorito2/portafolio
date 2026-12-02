@@ -315,7 +315,7 @@ export const portfolio: PortfolioData = {
       name: 'Emilia Duarte · Foto & Cine',
       category: 'portfolio',
       description:
-        'Portafolio para una fotógrafa y camarógrafa: intro con scroll fijado donde el video se reproduce mientras el texto se revela, y galería de trabajos con animaciones GSAP.',
+        'Portafolio conceptual para una fotógrafa y camarógrafa ficticia: intro con scroll fijado donde el video se reproduce mientras el texto se revela, y galería de trabajos con animaciones GSAP.',
       tags: ['React', 'GSAP', 'Lenis'],
       href: 'https://portafolio-camarografo.vercel.app',
       repo: 'https://github.com/kilorito2/portafolio-camarografo',
