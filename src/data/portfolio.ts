@@ -304,7 +304,7 @@ export const portfolio: PortfolioData = {
       name: 'Velmont Grand Hotel',
       category: 'landing',
       description:
-        "Sitio de un hotel de lujo en la Côte d'Azur: hero a pantalla completa, buscador de reservas y secciones de estancia, gastronomía, wellness y experiencias.",
+        "Sitio de un hotel de lujo ficticio en la Côte d'Azur: hero a pantalla completa, buscador de reservas y secciones de estancia, gastronomía, wellness y experiencias.",
       tags: ['HTML', 'CSS', 'JavaScript'],
       href: 'https://velmont-grand-hotel.vercel.app',
       repo: 'https://github.com/kilorito2/velmont-grand-hotel',
