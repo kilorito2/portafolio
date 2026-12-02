@@ -174,7 +174,7 @@ export const portfolio: PortfolioData = {
       name: 'Takitho',
       category: 'fullstack',
       description:
-        'Proyecto personal: pedidos online para una taquería de barrio, con carta y checkout para clientes, tablero de cocina en vivo y panel de administración. Los precios y horarios los decide siempre el servidor. Tiene 562 tests automáticos.',
+        'Proyecto personal: pedidos online para una taquería de barrio, con carta y checkout para clientes, tablero de cocina en vivo y panel de administración. Los precios y horarios los decide siempre el servidor. Tiene 562 tests automáticos y CI en GitHub Actions.',
       tags: ['React', 'TypeScript', 'Supabase', 'Tailwind CSS'],
       repo: 'https://github.com/kilorito2/takitho',
       image: '/projects/takitho.jpg',
@@ -342,7 +342,7 @@ export const portfolio: PortfolioData = {
       highlights: [
         'Rust Sonar: mezclador de audio para Windows en Rust; 4,8 MB de RAM en segundo plano contra 275 MB de SteelSeries GG',
         'Michi: navegador para Windows en Rust sobre WebView2, con instalador publicado',
-        'Takitho: sistema de pedidos con tablero de cocina en vivo, 562 tests automáticos',
+        'Takitho: sistema de pedidos con tablero de cocina en vivo, 562 tests automáticos y CI en GitHub Actions',
         'Mirra: control de la PC desde el celular por WebRTC cifrado, con tests unitarios y end-to-end',
       ],
     },
